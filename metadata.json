@@ -1,0 +1,6 @@
+{
+  "name": "SAVER Pos",
+  "description": "Hệ thống quản lý bán hàng, kho linh kiện chống thất thoát, hóa đơn và sổ công nợ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
